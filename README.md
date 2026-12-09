@@ -1,3 +1,3 @@
-This was vibecoded so I can get to ma shit easier
+all this does is redirect to my website 🔥
 
-https://cjtg999.github.io/
+https://cjtg999.lol/
